@@ -18,7 +18,11 @@ Chatbot (confidence 1.00): The university has a dedicated placement cell that as
 Python, NLTK, TensorFlow/Keras, scikit-learn, pandas, NumPy
 
 ## Run it
-The notebook reads an `intents.json` file (made of tags, patterns and responses) from `/content/` in Google Colab. Upload it before running.
+1. Open `University_FAQ_Bot.ipynb` in Google Colab.
+2. Upload `intents.json` from this repo. The notebook reads it from `/content/intents.json`.
+3. Run all cells and chat with the bot. Type `quit` to stop.
+
+> **Note:** The original `intents.json` was lost. The one here is a reconstruction with 8 intents (greeting, admissions, courses, fees, exams, hostel, placements, goodbye). Where the notebook's saved output shows a bot reply, that reply is reused word for word. The training questions were written new, so retraining will give results close to, but not exactly the same as, the original run.
 ```bash
 pip install nltk tensorflow scikit-learn pandas numpy
 ```

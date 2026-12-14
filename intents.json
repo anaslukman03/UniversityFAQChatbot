@@ -1,0 +1,160 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Hi there",
+        "Good morning",
+        "Good afternoon",
+        "Good evening",
+        "Is anyone there?",
+        "Hello, I need some help",
+        "Hey, can you help me?"
+      ],
+      "responses": [
+        "Hi! Ask me anything about the university.",
+        "Hello! How can I help you with your university questions today?",
+        "Hey there! I can help with admissions, courses, fees, exams, hostels and placements."
+      ]
+    },
+    {
+      "tag": "admissions",
+      "patterns": [
+        "How do I apply to the university?",
+        "What is the admission process?",
+        "How is the student admission process?",
+        "How can I get admission?",
+        "What documents are needed for admission?",
+        "When does the application open?",
+        "What are the entry requirements?",
+        "Can I apply online?",
+        "What is the deadline for applications?",
+        "How do I register as a new student?"
+      ],
+      "responses": [
+        "You can apply online through the university admission portal by submitting the required documents.",
+        "Applications are made through the online admission portal. Please prepare your academic results and identification documents.",
+        "Check the entry requirements on the admission portal, then submit your application and documents online before the deadline."
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "What courses are available?",
+        "What courses available in this university?",
+        "Which programs do you offer?",
+        "Do you offer postgraduate programs?",
+        "Can I study for a PhD here?",
+        "What degrees can I take?",
+        "List of courses offered",
+        "Do you have computer science courses?",
+        "What faculties are there?",
+        "Are there any diploma programs?"
+      ],
+      "responses": [
+        "The university offers undergraduate, postgraduate, and doctoral programs across various disciplines.",
+        "We offer a wide range of undergraduate, master's and PhD programs. The full list is on the university website.",
+        "Programs are available at undergraduate, postgraduate and doctoral levels across many faculties."
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "How much are the fees?",
+        "How about fees for the study?",
+        "What is the tuition fee?",
+        "How much does it cost to study here?",
+        "Is there a fee structure?",
+        "Can I pay fees in installments?",
+        "Are there any scholarships?",
+        "How do I pay my tuition fees?",
+        "Is financial aid available?",
+        "What is the cost per semester?"
+      ],
+      "responses": [
+        "Tuition fees vary by program. Detailed fee structures are available on the university website.",
+        "Fees depend on your program and level of study. Please check the official fee structure on the university website.",
+        "Fee details, payment methods and scholarship information can be found on the university website or at the bursary office."
+      ]
+    },
+    {
+      "tag": "exams",
+      "patterns": [
+        "When are the final exams?",
+        "Where can I find the exam schedule?",
+        "What is the exam timetable?",
+        "When will exam results be released?",
+        "How do I check my exam results?",
+        "Can I resit a failed exam?",
+        "What happens if I miss an exam?",
+        "How is the grading done?",
+        "When is the mid-semester exam?"
+      ],
+      "responses": [
+        "The examination timetable is published on the student portal before each exam period.",
+        "Exam schedules and results are released through the student portal. Please check it regularly for updates.",
+        "For exam dates, results and resit rules, please refer to the student portal or contact the examination unit."
+      ]
+    },
+    {
+      "tag": "hostel",
+      "patterns": [
+        "Is there a hostel on campus?",
+        "Students got their hostel in the campus?",
+        "Do you provide accommodation?",
+        "How do I apply for a hostel?",
+        "Where can I stay during my studies?",
+        "Is hostel accommodation available for first-year students?",
+        "How much is the hostel fee?",
+        "Are there rooms on campus?",
+        "Can I live in the college?"
+      ],
+      "responses": [
+        "Yes, on-campus hostel facilities are available for students, subject to availability.",
+        "The university provides on-campus accommodation. Apply through the student portal, as rooms are limited.",
+        "Hostel rooms are available on campus on a first-come, first-served basis. Fees depend on the room type."
+      ]
+    },
+    {
+      "tag": "placements",
+      "patterns": [
+        "Is there any job placement?",
+        "After graduation, is there any work placement for students?",
+        "Does the university help with internships?",
+        "Do you help students find jobs?",
+        "Is there a career center?",
+        "Which companies hire your graduates?",
+        "How do I apply for an internship?",
+        "Do you offer industrial training?",
+        "Is there a placement cell?"
+      ],
+      "responses": [
+        "The university has a dedicated placement cell that assists students with internships and job placements.",
+        "Our career and placement office helps students find internships and jobs, and organizes career fairs with industry partners.",
+        "Yes! The placement cell supports students with internships, industrial training and graduate job opportunities."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later",
+        "Thanks, bye",
+        "Okay, I think that's all for today, bye",
+        "That's all, thank you",
+        "Thank you for your help",
+        "Have a nice day",
+        "I have to go now"
+      ],
+      "responses": [
+        "Goodbye! Best of luck with your studies.",
+        "You're welcome! Have a great day.",
+        "Bye! Feel free to come back if you have more questions."
+      ]
+    }
+  ]
+}
